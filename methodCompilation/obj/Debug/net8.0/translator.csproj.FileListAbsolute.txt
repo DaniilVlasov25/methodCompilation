@@ -1,0 +1,15 @@
+C:\Users\Daniil\Desktop\methodCompilation\bin\Debug\net8.0\translator.exe
+C:\Users\Daniil\Desktop\methodCompilation\bin\Debug\net8.0\translator.deps.json
+C:\Users\Daniil\Desktop\methodCompilation\bin\Debug\net8.0\translator.runtimeconfig.json
+C:\Users\Daniil\Desktop\methodCompilation\bin\Debug\net8.0\translator.dll
+C:\Users\Daniil\Desktop\methodCompilation\bin\Debug\net8.0\translator.pdb
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.AssemblyInfoInputs.cache
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.AssemblyInfo.cs
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.csproj.CoreCompileInputs.cache
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.sourcelink.json
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.dll
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\refint\translator.dll
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.pdb
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\translator.genruntimeconfig.cache
+C:\Users\Daniil\Desktop\methodCompilation\obj\Debug\net8.0\ref\translator.dll
